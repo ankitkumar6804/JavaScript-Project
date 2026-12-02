@@ -1,0 +1,38 @@
+body{
+    background-color: black;
+    
+}
+
+.main{
+    border: 2px solid  green;
+    width: 200px;
+    text-align: center;
+    margin: 32px;
+    height: 200px;
+    border-radius: 12px;
+    background-color: #555;
+    box-shadow: 12px green;
+}
+.count{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.a{
+    padding: 6px 10px;
+    border-radius: 50%;
+    background-color: red;
+    border: none;
+}
+.b{
+    padding: 6px 18px;
+    border-radius: 158px;
+    background-color: rgb(113, 249, 113);
+    border: none;
+}
+.c{
+    padding: 6px 10px;
+    border-radius: 50%;
+    background-color: green;
+    border: none;
+}

@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background: #e8efff;
+}
+
+.container {
+width: 380px;
+
+padding: 35px;
+background: white;
+border-radius: 12px;
+box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+h1 {
+text-align: center;
+color: #222;
+margin-bottom: 10px;
+}
+ 
+.subtitle {
+text-align: center;
+color: #777;
+font-size: 14px;
+margin-bottom: 30px;
+}
+
+.input-group {
+margin-bottom: 22px;
+}
+
+label {
+display: block;
+margin-bottom: 8px;
+font-weight: 600;
+color: #333;
+}
+
+input {
+width: 100%;
+padding: 12px;
+border: 1px solid #ccc;
+border-radius: 6px;
+outline: none;
+font-size: 15px;
+}
+
+input:focus {
+border-color: #4169e1;
+}
+
+small {
+display: block;
+margin-top: 6px;
+font-size: 12px;
+color: red;
+}
+
+button {
+width: 100%;
+padding: 13px;
+background: #4169e1;
+color: white;
+border: none;
+border-radius: 6px;
+font-size: 16px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover {
+background: #244ac4;
+}
+
+#successMessage {
+
+text-align: center;
+margin-top: 15px;
+color: green;
+font-weight: bold;
+}
